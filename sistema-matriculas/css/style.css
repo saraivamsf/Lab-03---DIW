@@ -1,0 +1,254 @@
+
+:root {
+    --cor-primaria: #1e3a5f;
+    --cor-secundaria: #2563eb;
+    --cor-fundo: #f1f5f9;
+    --cor-texto: #1e293b;
+    --cor-borda: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--cor-fundo) !important;
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+/* BARRA DE NAVEGACAO */
+
+.navbar {
+    background-color: var(--cor-primaria) !important;
+    padding: 16px 0;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.navbar-brand {
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* TITULOS */
+
+h2 {
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+h5 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* CARDS */
+
+.card {
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000006 !important;
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: white;
+    padding: 18px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.card-body {
+    padding: 18px;
+}
+
+/* CONTADORES */
+
+.row .card {
+    padding: 24px !important;
+    border-left: 4px solid var(--cor-secundaria);
+}
+
+.row .card h5 {
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.row .card h2 {
+    color: var(--cor-primaria);
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+/* TABELAS */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8fafc;
+    color: #475569;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    padding: 14px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 15px 14px;
+    vertical-align: middle;
+    border-color: var(--cor-borda);
+}
+
+.table tbody tr:hover td {
+    background-color: #f8fafc;
+}
+
+/* BOTOES */
+
+.btn {
+    border-radius: 7px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.btn-success {
+    background-color: #059669;
+    border-color: #059669;
+}
+
+.btn-danger {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+.btn-warning {
+    background-color: #fef3c7;
+    border-color: #fde68a;
+    color: #92400e;
+}
+
+.btn-sm {
+    padding: 7px 12px;
+}
+
+/* MENU DA SECRETARIA */
+
+#menu {
+    background-color: white;
+    padding: 14px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+}
+
+#menu .btn {
+    border: none;
+    color: #475569;
+    padding: 10px 18px;
+}
+
+#menu .btn:hover {
+    background-color: #e0e7ff;
+    color: var(--cor-secundaria);
+}
+
+/* FORMULARIOS */
+
+.form-control,
+.form-select {
+    border-radius: 7px;
+    border: 1px solid #cbd5e1;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--cor-secundaria);
+    box-shadow: 0 0 0 3px #2563eb20;
+}
+
+/* LOGIN */
+
+body:has(#formLogin) {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a5f,
+        #2563eb
+    ) !important;
+}
+
+body:has(#formLogin) .card {
+    padding: 36px !important;
+    border: none;
+    border-radius: 16px;
+    max-width: 100%;
+}
+
+#formLogin .form-control {
+    padding: 12px;
+}
+
+#formLogin .btn {
+    padding: 12px;
+}
+
+#formLogin .form-label {
+    font-weight: 500;
+}
+
+/* MODAIS */
+
+.modal-content {
+    border: none;
+    border-radius: 14px;
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--cor-borda);
+}
+
+/* MENSAGENS */
+
+.alert {
+    border-radius: 8px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    #menu .btn {
+        padding: 8px 12px;
+    }
+
+    .card-body {
+        padding: 12px;
+    }
+}
