@@ -280,15 +280,15 @@ de Row Level Security (RLS).
 
 ### Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](docs/diagrama-casos-de-uso.png)
+![Diagrama de Casos de Uso](sistema-matriculas/docs/diagrama-casos-de-uso.png)
 
 ### Diagrama de Classes
 
-![Diagrama de Classes](docs/diagrama-classes.png)
+![Diagrama de Classes](sistema-matriculas/docs/diagrama-classes.png)
 
 ### Diagrama de Arquitetura
 
-![Diagrama de Arquitetura](docs/diagrama-arquitetura.png)
+![Diagrama de Arquitetura](sistema-matriculas/docs/diagrama-arquitetura.png)
 
 ## 11. Decisões de Projeto
 
